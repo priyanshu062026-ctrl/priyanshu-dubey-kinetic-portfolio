@@ -1,0 +1,8 @@
+{
+  "name": "Remix Priyanshu Dubey — Kinetic Portfolio",
+  "description": "High-craft monochrome kinetic portfolio for Priyanshu Dubey, Frontend Developer and founder of PriD Labs, featuring scroll-choreographed GSAP timelines and a WebGL vertex-bent 3D showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

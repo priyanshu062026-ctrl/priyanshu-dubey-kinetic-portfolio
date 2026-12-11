@@ -1,0 +1,121 @@
+{
+  "sourceUrl": "https://prid-labs.vercel.app/infra",
+  "collectedAt": "2026-12-06",
+  "pageTitle": "PriD Labs | Showcase & AppStore",
+  "mainScreenshots": {
+    "fullPage": "/screenshots/prid-infra-full.png",
+    "showcaseHero": "/screenshots/prid-infra-showcase.png",
+    "showcaseTrack": "/screenshots/prid-infra-track.png",
+    "appStoreSection": "/screenshots/prid-infra-appstore.png"
+  },
+  "productionShowcases": [
+    {
+      "id": "promptx",
+      "title": "PromptX",
+      "tag": "AI PROMPT BUILDER",
+      "description": "An advanced, AI-powered prompt construction workspace designed to refine human thought into highly structured, machine-optimized prompt templates using Gemini language processing models.",
+      "url": "https://promptx-build.netlify.app/",
+      "cardCover": "/screenshots/promptx-card-cover.png",
+      "siteScreenshot": "/screenshots/promptx-site.png"
+    },
+    {
+      "id": "whereishumour",
+      "title": "Where Is Humour",
+      "tag": "INTERACTIVE COMEDY",
+      "description": "An interactive digital comedy experience charting humorous expressions, experimental game loops, and responsive design interfaces crafted for desktop and mobile browsers.",
+      "url": "https://whereishumour.netlify.app/",
+      "cardCover": "/screenshots/whereishumour-card-cover.png",
+      "siteScreenshot": "/screenshots/whereishumour-site.png"
+    },
+    {
+      "id": "medhax",
+      "title": "Medhax",
+      "tag": "HEALTHTECH",
+      "description": "Healthcare technology platform designed to streamline clinical workflows, medical insights, and patient-first digital experiences.",
+      "url": null,
+      "note": "No external URL on /infra; triggers JS preview alert"
+    },
+    {
+      "id": "catchy-world",
+      "title": "Catchy World",
+      "tag": "SOCIAL MEDIA MANAGENT",
+      "description": "A brieif Webite for social media managment agecy called CAtchy World",
+      "url": "https://catchy-world.vercel.app/",
+      "siteScreenshot": "/screenshots/catchy-world-site.png"
+    },
+    {
+      "id": "edu",
+      "title": "Educational Platform",
+      "tag": "EDTECH",
+      "description": "Next-generation interactive learning ecosystem providing intuitive web-based education tools and skill mastery modules.",
+      "url": null,
+      "cardCover": "/screenshots/edu-platform-card-cover.png"
+    },
+    {
+      "id": "analytics",
+      "title": "PriD Analytics",
+      "tag": "INSIGHTS PLATFORM",
+      "description": "A lightweight user analytics hub tracking anonymous page interactions, LCP performance, and loading bottlenecks across PriD Showcase sites.",
+      "url": null,
+      "note": "No external URL on /infra; triggers JS preview alert"
+    }
+  ],
+  "androidAppStore": [
+    {
+      "id": "pac-rush",
+      "title": "PAC-RUSH",
+      "category": "ARCADE",
+      "version": "v1.0.0",
+      "size": "60.2 MB",
+      "minAndroid": "Android 8.0+",
+      "downloads": 155,
+      "rating": 4.9,
+      "description": "12 MODES , 4 GHOSTS , 1 STYLE the EL CLASSICO GAME IS BCK !",
+      "coverImage": "/screenshots/pac-rush-cover.png"
+    },
+    {
+      "id": "gem-snake",
+      "title": "GEM SNAKE (PriD Snake)",
+      "category": "CLASSIC ARCADE",
+      "version": "v1.0.0",
+      "size": "60.2 MB",
+      "minAndroid": "Android 8.0+",
+      "downloads": 202,
+      "rating": 4.8,
+      "description": "4 Biomes , 4 fruits , 4 snakes , GAME IS ON !",
+      "coverImage": "/screenshots/snake-cover.png"
+    }
+  ],
+  "sublinks": [
+    {
+      "label": "PriD Labs Landing Portal",
+      "url": "https://prid-labs.vercel.app/",
+      "screenshot": "/screenshots/prid-labs-portal.png"
+    },
+    {
+      "label": "PriD Labs Home",
+      "url": "https://prid-labs.vercel.app/home",
+      "screenshot": "/screenshots/prid-labs-home.png"
+    },
+    {
+      "label": "PriD Labs Blog",
+      "url": "https://prid-labs.vercel.app/blog",
+      "screenshot": "/screenshots/prid-labs-blog.png"
+    },
+    {
+      "label": "PriD Labs Contact",
+      "url": "https://prid-labs.vercel.app/contact",
+      "screenshot": "/screenshots/prid-labs-contact.png"
+    },
+    {
+      "label": "YouTube (@PromptXPriyanshuDubey)",
+      "url": "https://www.youtube.com/@PromptXPriyanshuDubey",
+      "screenshot": "/screenshots/prid-youtube.png"
+    },
+    {
+      "label": "Instagram (@prid_labs_official)",
+      "url": "https://www.instagram.com/prid_labs_official",
+      "screenshot": "/screenshots/prid-instagram.png"
+    }
+  ]
+}
